@@ -95,8 +95,8 @@ const TestimonialPaperCarousel = ({
                   <blockquote className="text-balance text-[length:var(--text-h3)] font-light leading-[1.3] [overflow-wrap:anywhere]">{`“${item.quote}”`}</blockquote>
                   <div className="mt-auto flex items-center gap-4 border-t border-border pt-4">
                     {item.imageSrc && (
-                      <div className="relative isolate size-12 shrink-0 overflow-hidden bg-[radial-gradient(120%_90%_at_70%_20%,color-mix(in_srgb,var(--accent)_70%,white),color-mix(in_srgb,var(--accent)_45%,var(--deep))_45%,var(--deep))]">
-                        <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover mix-blend-multiply brightness-90 contrast-[1.4] grayscale" />
+                      <div className="relative isolate size-12 shrink-0 overflow-hidden border border-border bg-muted">
+                        <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
                       </div>
                     )}
                     <div className="flex min-w-0 flex-col gap-0.5">

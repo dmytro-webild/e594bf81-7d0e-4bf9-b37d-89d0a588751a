@@ -72,7 +72,7 @@ const AboutLitStatement = ({
                 imageSrc={imageSrc}
                 imageAlt={imageAlt}
                 strength={0.12}
-                className="isolate aspect-[4/5] rounded-none bg-[radial-gradient(120%_90%_at_70%_20%,color-mix(in_srgb,var(--accent)_70%,white),color-mix(in_srgb,var(--accent)_45%,var(--deep))_45%,var(--deep))] [&_img]:mix-blend-multiply [&_img]:brightness-90 [&_img]:contrast-[1.4] [&_img]:grayscale"
+                className="isolate aspect-[4/5] rounded-none bg-muted border border-border"
               />
               {imageCaption && (
                 <p className="absolute bottom-3 left-3.5 font-mono text-[length:var(--text-label)] text-white/80">{imageCaption}</p>
