@@ -66,8 +66,8 @@ export default function HomePage() {
               description: "Engineered for maximum reliability across live esports broadcasts, creator networks, and interactive tournaments worldwide."
             }
           ]}
-          imageSrc="photo://red energy tunnel gaming"
-          imageAlt="Red fury video tunnel broadcast"
+          imageSrc="https://img.b2bpic.net/free-photo/3d-rendering-futuristic-background-with-neon-red-blue-lights_181624-11660.jpg"
+          imageAlt="A 3D rendering of a futuristic background with neon red and blue lights"
           imageCaption="redfury studio · arena"
         />
       </div>
@@ -80,24 +80,24 @@ export default function HomePage() {
             {
               title: "Esports IP Operations",
               description: "Turnkey tournament production, broadcasts, and high-octane competitive event management.",
-              imageSrc: "photo://red energy tunnel gaming",
-              imageAlt: "Red energy video tunnel for esports production",
+              imageSrc: "https://img.b2bpic.net/free-photo/cool-futuristic-illustration-with-bright-disco-ball-center_181624-11622.jpg",
+              imageAlt: "Cool futuristic illustration with a bright disco ball at the center",
               href: "#contact",
               linkText: "Explore Production"
             },
             {
               title: "Creator Engine",
               description: "Dedicated infrastructure, custom broadcast assets, and creator amplification tools for gaming talent.",
-              imageSrc: "photo://sci fi neon gaming tunnel",
-              imageAlt: "Sci-fi neon video tunnel for creator hub",
+              imageSrc: "https://img.b2bpic.net/free-photo/yhjbl4juw7hla2ivuhtcobmjxnbqkm36imcakabgjpg_181624-56965.jpg",
+              imageAlt: "YhJBl4juW7HLa2ivuHTcOBmjXnbqkM36IMcaKABgjpg",
               href: "#contact",
               linkText: "Join Creator Hub"
             },
             {
               title: "Interactive Entertainment",
               description: "Original gaming media, immersive storytelling, and dynamic digital assets for modern audiences.",
-              imageSrc: "photo://red energy tunnel gaming",
-              imageAlt: "Red energy video tunnel for interactive entertainment",
+              imageSrc: "https://img.b2bpic.net/free-photo/cosmic-background-with-colorful-laser-lights_181624-26485.jpg",
+              imageAlt: "Cosmic background with colorful laser lights",
               href: "#contact",
               linkText: "View Ecosystem"
             }
