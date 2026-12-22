@@ -23,7 +23,7 @@ export default function HomePage() {
 
       <div id="home" data-webild-section="HeroDrift" data-webild-section-id="HeroDrift-1" data-section="home">
         <HeroDrift
-          title="Welcome to REDFURY"
+          title="REDFURY"
           description="Redefining the boundaries of competitive gaming, original entertainment and cinematic experiences. We are the architects of the new digital arena."
           tags={[
             "Gaming Evolution",
@@ -66,8 +66,8 @@ export default function HomePage() {
               description: "Engineered for maximum reliability across live esports broadcasts, creator networks, and interactive tournaments worldwide."
             }
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/gamer-playing-video-game_23-2151948238.jpg"
-          imageAlt="Gamer playing video game"
+          imageSrc="photo://red energy tunnel gaming"
+          imageAlt="Red fury video tunnel broadcast"
           imageCaption="redfury studio · arena"
         />
       </div>
@@ -80,24 +80,24 @@ export default function HomePage() {
             {
               title: "Esports IP Operations",
               description: "Turnkey tournament production, broadcasts, and high-octane competitive event management.",
-              imageSrc: "https://img.b2bpic.net/free-photo/view-3d-personal-computer-with-workstation_23-2150713997.jpg",
-              imageAlt: "View of 3d personal computer with workstation",
+              imageSrc: "photo://red energy tunnel gaming",
+              imageAlt: "Red energy video tunnel for esports production",
               href: "#contact",
               linkText: "Explore Production"
             },
             {
               title: "Creator Engine",
               description: "Dedicated infrastructure, custom broadcast assets, and creator amplification tools for gaming talent.",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-asian-singer-with-microphone-recording-song-record-music-studio-with-sound-producer_627829-3666.jpg",
-              imageAlt: "Young asian singer with microphone recording song in record music studio with sound producer",
+              imageSrc: "photo://sci fi neon gaming tunnel",
+              imageAlt: "Sci-fi neon video tunnel for creator hub",
               href: "#contact",
               linkText: "Join Creator Hub"
             },
             {
               title: "Interactive Entertainment",
               description: "Original gaming media, immersive storytelling, and dynamic digital assets for modern audiences.",
-              imageSrc: "https://img.b2bpic.net/free-photo/view-professional-photographer-filming-teens-headsets-playing-video-games-video-game_1268-25922.jpg",
-              imageAlt: "View of a professional photographer filming teens in headsets playing video games in video game",
+              imageSrc: "photo://red energy tunnel gaming",
+              imageAlt: "Red energy video tunnel for interactive entertainment",
               href: "#contact",
               linkText: "View Ecosystem"
             }
