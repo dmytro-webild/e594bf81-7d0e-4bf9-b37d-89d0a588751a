@@ -57,14 +57,14 @@ const ServicesTiltCards = ({
               <BlurReveal as="article" delay={(index % 3) * 0.1} className="kit-card flex h-full flex-col gap-6 p-[1.375rem] lg:p-8">
                   <p aria-hidden="true" className="whitespace-nowrap font-mono text-[length:var(--text-label)]">{`[ ${pad(index + 1)} ]`}</p>
                   {withImages && (
-                    <div className="relative isolate aspect-[4/3] w-full overflow-hidden bg-[radial-gradient(120%_90%_at_70%_20%,color-mix(in_srgb,var(--accent)_70%,white),color-mix(in_srgb,var(--accent)_45%,var(--deep))_45%,var(--deep))]">
+                    <div className="relative isolate aspect-[4/3] w-full overflow-hidden bg-muted border border-border">
                       {item.imageSrc && (
                         <Media
                           src={item.imageSrc}
                           alt={item.imageAlt ?? ""}
                           loading="lazy"
                           decoding="async"
-                          className="absolute inset-0 size-full scale-[1.06] object-cover mix-blend-multiply brightness-90 contrast-[1.4] grayscale"
+                          className="absolute inset-0 size-full object-cover"
                         />
                       )}
                     </div>
